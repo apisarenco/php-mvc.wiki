@@ -1,7 +1,7 @@
 PhpMVC is not just another MVC framework. It is built for people that come from ASP.NET MVC and want to use a similar set of principles to quickly build web applications in PHP, without having a steep learning curve.
 
 ***
-## Current project state: early Alpha. Usage is encouraged for enthusiasts, but know that you'll probably need to add fixes to the framework itself.
+**Current project state: early Alpha. Usage is encouraged for enthusiasts, but know that you'll probably need to add fixes to the framework itself.**
 ***
 
 ## Features of PhpMVC include:
