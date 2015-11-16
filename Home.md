@@ -39,14 +39,12 @@ The 3 directories are:
 ### Adding a controller
 Create a class source file in the App/Controllers directory, <ControllerName>.class.php. The class must extend \PhpMvc\Core\Controller class. If that controller will use views, you will need to add the <ControllerName> directory into App/Views directory.
 Sample code (from the included demo):
-`
-    <?php
-    //File Name: App/Controllers/Home.class.php
-    namespace App\Controllers;
-    use App\Models\Home\IndexVM;
-    class Home extends \PhpMvc\Core\Controller {
-    }
-`
+    `<?php`
+    `//File Name: App/Controllers/Home.class.php`
+    `namespace App\Controllers;`
+    `use App\Models\Home\IndexVM;`
+    `class Home extends \PhpMvc\Core\Controller {`
+    `}`
 
 ### Adding an action
 Create a public method called <Action>. The default action is Index, unless specified differently in Routes.
